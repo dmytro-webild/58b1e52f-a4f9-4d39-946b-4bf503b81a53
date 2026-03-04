@@ -10,7 +10,7 @@ import TestimonialCardTwo from '@/components/sections/testimonial/TestimonialCar
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import ContactFaq from '@/components/sections/contact/ContactFaq';
 import FooterSimple from '@/components/sections/footer/FooterSimple';
-import { AlertCircle, Award, Star, ThumbsUp, CheckCircle, Phone } from 'lucide-react';
+import { AlertCircle, Award, Star, ThumbsUp, CheckCircle, Phone, Zap } from 'lucide-react';
 
 export default function LandingPage() {
   return (
@@ -135,7 +135,7 @@ export default function LandingPage() {
       <div id="testimonials" data-section="testimonials">
         <TestimonialCardTwo
           title="What Our Customers Say"
-          description="Real testimonials from satisfied residential and commercial clients across San Diego."
+          description="30–45 minute average response time • Available 24/7\n\nReal testimonials from satisfied residential and commercial clients across San Diego."
           testimonials={[
             {
               id: "1",              name: "Jennifer Walsh",              role: "Homeowner, Mission Valley",              testimonial: "After a pipe burst at 2 AM, John Padilla responded within 20 minutes and fixed everything professionally. Couldn't ask for better service!",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-young-handsome-successful-man_1163-5475.jpg?_wi=4"
